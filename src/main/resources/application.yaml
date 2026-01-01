@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Parallel-Async-Programming-POC
+  profiles:
+    active: dev
+
+logging:
+  level:
+    root: INFO
+    org.example: DEBUG
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
